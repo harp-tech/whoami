@@ -39,7 +39,7 @@
       },
       "_disableToc": false,
       "_navRel": "../toc.html",
-      "_tocRel": "../build/toc.html"
+      "_tocRel": "../articles/toc.html"
     },
     "output": "../artifacts/docs/site/",
     "template": [
